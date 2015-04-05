@@ -7,7 +7,7 @@ bc. gpg --no-version --armor --sign WAIVER
 p. and it looks like the following:
 
 
-bc.. * Sebastian Hoß <mail@shoss.de>
+bc..   * Sebastian Hoß <mail@shoss.de>
 
     -----BEGIN PGP MESSAGE-----
 
