@@ -2,31 +2,56 @@ h1. Maturity Level
 
 p. Maturity level specification i'm using for my own projects.
 
-h2. ML-1
+h2. ML-0 (Brainstorming)
 
-h2. ML-2
+* Idea exists
 
-"!https://img.shields.io/travis/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/PROJECT_TITLE
+h2. ML-1 (Setup)
 
+* Repository created
+* "README":README-template pushed
+* "UNLICENSE":UNLICENSE-template pushed
+* "CONTRIBUTING":CONTRIBUTING-template pushed
+* "WAIVER":WAIVER-template pushed
 
-h2. ML-3
+h2. ML-2 (Prototype)
 
-"!https://www.ohloh.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/PROJECT_TITLE/
+* Initial code commited
+* ".travis.yml":travis-ci configuration pushed
+* The following badge can be added to the project badges header:
 
-"!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE
-
-
-h2. ML-4
-
-"!https://img.shields.io/coveralls/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":https://coveralls.io/r/sebhoss/PROJECT_TITLE
-
-
-h2. ML-5
-
-"!https://scan.coverity.com/projects/PROJECT_NUMBER/badge.svg!":https://scan.coverity.com/projects/PROJECT_NUMBER
+bc. "!https://img.shields.io/travis/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/PROJECT_TITLE
 
 
-h2. ML-6
+h2. ML-3 (1.0.0)
 
-"!https://badges.gitter.im/Join%20Chat.svg!":https://gitter.im/sebhoss/PROJECT_TITLE?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge
+* First release published
+* The following badges can be added to the project badges header:
+
+bc. "!https://www.ohloh.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/PROJECT_TITLE/
+bc. "!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE
+
+
+h2. ML-4 (Regressions)
+
+* Code coverage setup with coveralls complete
+* The following badge can be added to the project badges header:
+
+bc. "!https://img.shields.io/coveralls/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":https://coveralls.io/r/sebhoss/PROJECT_TITLE
+
+
+h2. ML-5 (Quality)
+
+* Coverity code scan setup complete
+* The following badge can be added to the project badges header:
+
+bc. "!https://scan.coverity.com/projects/PROJECT_NUMBER/badge.svg!":https://scan.coverity.com/projects/PROJECT_NUMBER
+
+
+h2. ML-6 (Communication)
+
+# Gitter chat setup complete
+* The following badge can be added to the project badges header:
+
+bc. "!https://badges.gitter.im/Join%20Chat.svg!":https://gitter.im/sebhoss/PROJECT_TITLE?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge
 
