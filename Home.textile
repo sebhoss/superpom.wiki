@@ -1,0 +1,10 @@
+h1. Welcome to the superpom wiki!
+
+This wiki contains a number of templates and guidelines i'm using in my own project.
+
+h2. Templates
+
+* "README":README-template
+* "CONTRIBUTING":CONTRIBUTING-template
+* "LICENSE":LICENSE-template
+
