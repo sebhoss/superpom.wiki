@@ -1,6 +1,6 @@
 h1. License template
 
-p. Place a file called *LICENSE* in the root of the project. Copy the following text into it:
+p. Place a file called *UNLICENSE* in the root of the project. Copy the following text into it:
 
 
 bq.. This is free and unencumbered software released into the public domain.

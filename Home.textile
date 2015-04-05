@@ -6,5 +6,5 @@ h2. Templates
 
 * "README":README-template
 * "CONTRIBUTING":CONTRIBUTING-template
-* "LICENSE":LICENSE-template
+* "UNLICENSE":UNLICENSE-template
 
