@@ -1,6 +1,51 @@
-h1. PROJECT_TITLE 
+h1. README template
 
-h2. "!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE "!https://img.shields.io/travis/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/PROJECT_TITLE
+p. The following document describes the README template/layout i'm using in my own projects.
 
+h2. General layout
 
-"!https://www.ohloh.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/PROJECT_TITLE/
+bc.. h1. PROJECT_TITLE
+h2. [badges]
+h2. Usage
+h3. Integration
+h2. License
+
+h3. Explanation
+
+p. *PROJECT_TITLE* is just the (human-readble) title of the project.
+
+p. *[badges]* is a list of badges according to the maturity level of the project.
+
+p. *Usage* contains code examples and general usage tips/hints in order to use the project.
+
+p. *Integration* is a subsection of *Usage* and explains how the project can be integration into other projects.
+
+p. *License* is a short description of the project's license. Mostly refers to "UNLICENSE":UNLICENSE-template file inside the project itself.
+
+h2. Example
+
+p. The following is a short example of such a README file. The header levels have been adjusted to better fit into this wiki page.
+
+h3. Example Project
+
+h2. "!https://www.ohloh.net/p/reguloj/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/reguloj/ "!https://img.shields.io/maven-central/v/com.github.sebhoss/reguloj.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/reguloj "!https://img.shields.io/travis/sebhoss/reguloj/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/reguloj "!https://img.shields.io/coveralls/sebhoss/reguloj/master.svg?style=flat-square!":https://coveralls.io/r/sebhoss/reguloj
+
+h2. Usage
+
+p. Call the @method@ on class @Something@ and be amazed.
+
+h3. Integration
+
+p. To use this project just declare the following dependency inside your POM:
+
+bc.. <dependency>
+  <groupId>com.github.sebhoss</groupId>
+  <artifactId>example-project</artifactId>
+  <version>${version.example-project}</version>
+</dependency>
+
+p. Replace ${version.example-project} with the "latest release":http://search.maven.org/#search%7Cga%7C1%7Cg%3Acom.github.sebhoss%20a%3Aexample-project
+
+h2. License
+
+This project is licensed under the "UNLICENSE":http://unlicense.org/. See the UNLICENSE file for more information.
