@@ -126,5 +126,5 @@ International license.
 
 h1. Credits
 
-Agis Anastasopoulos / "@agisanast":https://twitter.com/agisanast/ / http://agis.io/
-Sebastian Hoß / "@sebhoss":https://sebhoss.github.io/
+* Agis Anastasopoulos / "@agisanast":https://twitter.com/agisanast/ / http://agis.io/
+* Sebastian Hoß / "@sebhoss":https://sebhoss.github.io/
