@@ -14,7 +14,7 @@ h3. Explanation
 
 p. *PROJECT_TITLE* is just the (human-readble) title of the project.
 
-p. *[badges]* is a list of badges according to the maturity level of the project.
+p. *[badges]* is a list of badges according to the "maturity level":maturity-level of the project.
 
 p. *Usage* contains code examples and general usage tips/hints in order to use the project.
 
