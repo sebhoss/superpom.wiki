@@ -6,10 +6,27 @@ h2. ML-1
 
 h2. ML-2
 
+"!https://img.shields.io/travis/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/PROJECT_TITLE
+
+
 h2. ML-3
+
+"!https://www.ohloh.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/PROJECT_TITLE/
+
+"!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE
+
 
 h2. ML-4
 
+"!https://img.shields.io/coveralls/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":https://coveralls.io/r/sebhoss/PROJECT_TITLE
+
+
 h2. ML-5
 
+"!https://scan.coverity.com/projects/PROJECT_NUMBER/badge.svg!":https://scan.coverity.com/projects/PROJECT_NUMBER
+
+
 h2. ML-6
+
+!"https://badges.gitter.im/Join%20Chat.svg":https://gitter.im/sebhoss/PROJECT_TITLE?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge
+
