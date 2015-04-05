@@ -105,7 +105,7 @@ p. All merges are expected to be handled by GitHubs pull request feature.
 
 h2(#misc). Misc.
 
-p *Test before you push.* Do not push half-done work.
+p. *Test before you push.* Do not push half-done work.
 
 p. Use [annotated tags](http://git-scm.com/book/en/v2/Git-Basics-Tagging#Annotated-Tags) for marking releases or other important points in the history.
 
