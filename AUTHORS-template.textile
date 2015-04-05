@@ -1,0 +1,40 @@
+h1. AUTHORS template
+
+p. The AUTHORS file is used to capture all the signed waivers of the authors and contributors of a project. It can be generated using this command:
+
+bc. gpg --no-version --armor --sign WAIVER
+
+p. and it looks like the following:
+
+
+bc.. * Sebastian Hoß <mail@shoss.de>
+
+    -----BEGIN PGP MESSAGE-----
+
+    owGVU3tQVFUY57HCcMGBwR1NRpuzQ5ORK68xKG0Q5DHyGBEEjGqE+zjLPe7ee9f7
+    YNksbWBMiULjFYE4gUqSmIhZojBTApFEZIwlK1QsKDQQ4zTWUETWuXfxUf3VH3fm
+    nnO+7/u9zjm81NPNwz2Scir2EyDc/bTnXsprR1xyTmJmtuHQpWAQL1jtIipgZWAj
+    USEUgUkQwbOsLFulDWFhBUhmFSqUFrgwCVKsIElh2zLTUxLjs/KykrPSEsNiCCIZ
+    MJBBNClDQPJ2/DGAtFgAfX8w4mUoQkn9ATKLJCAJJtlGihDIAt6AhFWhLIgGjMCR
+    iA8FyYAjzdBVujgaCbxGDFcDCvLQhGQgmLTlYjMpExZSLIAavmsubpZFxEFeq+Xs
+    gIVIlLQCSaFpKEmCKKlwKkG1CwMSDwHiKZQ6DwjYFxmQtDZHhBbE71aQxGqTsSYr
+    FK1QVpBsV8+xdsKK5aqHKpRJkRUsVbNCcjF72AKFZ7DpD8yykLZQgsgSFqVK97ib
+    ecFmgcyiQAqTgCajekALPFZJKSplLA6PhDg0KBICHoh4TAdnosisIELcZwccBNhI
+    tQ4D48QxQ1HggFVEeNsmiGYJ2FhEs9gXliyEBNaOTAiXqS2kRRJcMd433pWaK3Zc
+    wQsydpfaBbFbWCxtIREnEVjDA4mYhKAyBFZSlBGU/odeXkVnUCFiFNJiBJQiIR7n
+    aMRiC0gevaQFZwQFamK8mo9RFetCwys1IpaUtHv63/tJYBn/NtSowScD0mRCIodJ
+    kjJe2RC+4KpS7aL+o4HQSlQnNFQbknAgPK1wFMZgQolSj1U6N3cPN68lHuoDdCN8
+    Au49zjFf/7+eO3s5ZKUylnbdEDpxOGmOOk86To7/2aarLjrb5hOU/Sv9TkX4k7rj
+    m5/vvzAaMqPoWnoGvriafq1o1FjZXXf7ljkh+VhkQF37xz9//U3n0dd6B6TRG01v
+    9Q+O1C5Mr3r/SkTfzcw9qLUlPsZReaZnbbtjouzlzBcC9JaC2Hlx5HZn36Gknxb6
+    vPNXlvllux0ZiluTvbVL3+2uDDc0d/QdLPrublnCM9tz0waFiRxzeK21c5vzA65s
+    acWNiFcr1hs8vTLmY7u+hR3Rjw6lHK/Oi5hL8d7V4xs0Oi+vDZqKGgj02f9h9MxH
+    0xXEjL6zpqO2d5Iumaiqyrzl2JgqLg/eP1ZV39VWPtn6C6pZ59ySlMHVrzj1RNvn
+    3fs2ftmjy/A+umSWmWzx018OD65sqRs59+LvDJoo1/dENTb6DcT+kHeuyLF781DC
+    G9crYsNTD6zbsOmzKzt7QgJ0q79KLyPDcx2de+8Oszl/NLtd1cc37vz04oLXY63l
+    E72Gwfb1/tUXpr3l7ecL56fenix2DptrYvZcfOX0sQP+m8Zy9yVuAU/LtU8tjJUE
+    3slflp2a30pszS8xXWrqaogbd06ucQSO9787daL4vd9WlM4m9UV+0vf68u7SU+lR
+    jMFQbmn6PtfZId2sB/GPG3Wzy641N3BeJ5v5HcUHhdHVc2+eYar09ugS2yP6pjtH
+    hn/0/Rs=
+    =Tyaz
+    -----END PGP MESSAGE-----
