@@ -28,5 +28,5 @@ h2. ML-5
 
 h2. ML-6
 
-!"https://badges.gitter.im/Join%20Chat.svg":https://gitter.im/sebhoss/PROJECT_TITLE?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge
+"!https://badges.gitter.im/Join%20Chat.svg!":https://gitter.im/sebhoss/PROJECT_TITLE?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge
 
