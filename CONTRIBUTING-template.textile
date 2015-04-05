@@ -102,7 +102,7 @@ p. This results in a branch that can be applied directly to the end of the "mast
 p. Note: This strategy is better suited for projects with short-running branches. Otherwise it might be better to occassionally merge the "master" branch instead of rebasing onto it.
 
 p. All merges are expected to be handled by GitHubs pull request feature.
-  
+
 h2(#misc). Misc.
 
 p *Test before you push.* Do not push half-done work.
