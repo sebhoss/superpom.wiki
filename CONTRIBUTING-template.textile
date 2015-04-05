@@ -4,7 +4,7 @@ p. This is a contributor guide inspired by the "Git Style Guide":https://github.
 
 p. If you feel like contributing, please do so! Fork the project and open a pull request.
 
-h2 Table of contents
+h2. Table of contents
 
 * "Branches":#branches
 * "Commits":#commits
