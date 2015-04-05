@@ -7,4 +7,3 @@ h2. Templates
 * "README":README-template
 * "CONTRIBUTING":CONTRIBUTING-template
 * "UNLICENSE":UNLICENSE-template
-

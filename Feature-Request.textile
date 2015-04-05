@@ -34,7 +34,3 @@ p. Where can additional documentation be found?
 h1. Dependencies
 
 p. List of dependencies
-
-
-
-
