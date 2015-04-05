@@ -1,0 +1,6 @@
+h1. PROJECT_TITLE 
+
+h2. "!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE "!https://img.shields.io/travis/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/PROJECT_TITLE
+
+
+"!https://www.ohloh.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/PROJECT_TITLE/
