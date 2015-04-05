@@ -17,17 +17,17 @@ h2(#branches). Branches
 * Branch names are called *issue-ISSUE_NUMBER*, e.g. *issue-123*.
 
 bc.. # good
-  $ git checkout -b issue-123
+$ git checkout -b issue-123
 
-  # bad - no reference to the actual issue
-  $ git checkout -b login_fix
+# bad - no reference to the actual issue
+$ git checkout -b login_fix
 
 p. 
 * When several people are working on the *same* feature, it might be convenient to have *personal* feature branches and a *team-wide* feature branch. In that case, suffix the name of branch with a slash, followed by the person's name for the personal branches and *master* for the team-wide branch:
 
 bc.. $ git checkout -b issue-123/master # team-wide branch
-  $ git checkout -b issue-123/maria # Maria's branch
-  $ git checkout -b issue-123/nick # Nick's branch
+$ git checkout -b issue-123/maria # Maria's branch
+$ git checkout -b issue-123/nick # Nick's branch
 
 p. 
 * "Merge":#merging at will the personal branches to the team-wide branch *after* rebasing onto it (in order to maintain a simple history). Eventually, the team-wide branch will be merged to @master@.
@@ -96,7 +96,7 @@ bc.. [my-branch] $ git fetch
 [my-branch] $ git rebase origin/master
 # then merge
 
-
+p. 
 * This results in a branch that can be applied directly to the end of the "master" branch and results in a very simple history.
 
 * Note: This strategy is better suited for projects with short-running branches. Otherwise it might be better to occassionally merge the "master" branch instead of rebasing onto it.
