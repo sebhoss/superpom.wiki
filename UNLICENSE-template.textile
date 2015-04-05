@@ -1,4 +1,4 @@
-h1. License template
+h1. UNLICENSE template
 
 p. Place a file called *UNLICENSE* in the root of the project. Copy the following text into it:
 
