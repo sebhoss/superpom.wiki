@@ -26,9 +26,10 @@ bc. "!https://img.shields.io/travis/sebhoss/PROJECT_TITLE/master.svg?style=flat-
 h2. ML-3 (1.0.0)
 
 * First release published
+* OpenHub setup complete
 * The following badges can be added to the project badges header:
 
-bc. "!https://www.ohloh.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/PROJECT_TITLE/
+bc. "!https://www.openhub.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.openhub.net/p/PROJECT_TITLE/
 bc. "!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE
 
 
