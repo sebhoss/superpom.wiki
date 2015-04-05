@@ -6,6 +6,8 @@ h2. General layout
 
 bc.. h1. PROJECT_TITLE
 h2. [badges]
+h3. Features
+h3. Development Status
 h2. Usage
 h3. Integration
 h3. Compatibility
@@ -32,6 +34,15 @@ h3. Example Project
 h2. "!https://www.ohloh.net/p/reguloj/widgets/project_thin_badge.gif!":https://www.ohloh.net/p/reguloj/ "!https://img.shields.io/maven-central/v/com.github.sebhoss/reguloj.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/reguloj "!https://img.shields.io/travis/sebhoss/reguloj/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/reguloj "!https://img.shields.io/coveralls/sebhoss/reguloj/master.svg?style=flat-square!":https://coveralls.io/r/sebhoss/reguloj
 
 p. Quick description or mission statement
+
+h3. Features
+
+* bulleted list of features
+* and another one
+
+h3. Development Status
+
+p. This project is feature complete and currently only receives minor maintanence updates.
 
 h2. Usage
 
