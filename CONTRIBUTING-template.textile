@@ -6,11 +6,35 @@ p. If you feel like contributing, please do so! Fork the project and open a pull
 
 h2. Table of contents
 
+* "Copyright":#copyright
 * "Branches":#branches
 * "Commits":#commits
 ** "Messages":#messages
 * "Merging":#merging
 * "Misc.":#misc
+
+h2(#copyright). Copyright
+
+* In case you are want to submit code to this project, you have to agree to the following license disclaimer/waiver. You can include this waiver in your "commit messages":#messages
+
+bc.. # Copyright waiver for <https://github.com/sebhoss/PROJECT_TITLE/>
+
+I dedicate any and all copyright interest in this software to the
+public domain. I make this dedication for the benefit of the public at
+large and to the detriment of my heirs and successors. I intend this
+dedication to be an overt act of relinquishment in perpetuity of all
+present and future rights to this software under copyright law.
+
+To the best of my knowledge and belief, my contributions are either
+originally authored by me or are derived from prior works which I have
+verified are also in the public domain and are not subject to claims
+of copyright by other parties.
+
+To the best of my knowledge and belief, no individual, business,
+organization, government, or other entity has any copyright interest
+in my contributions, and I affirm that I will not make contributions
+that are otherwise encumbered.
+
 
 h2(#branches). Branches
 
@@ -54,6 +78,8 @@ h3(#messages). Messages
 bc. ISSUE_NUMBER: ISSUE_TITLE
 
 * After that should come a blank line following by a more thorough description. It should be wrapped to *72 characters* and explain *why* the change is needed, *how* it addresses the issue and what *side-effects* it might have.
+
+* Optionally the "license waiver":#copyright can be placed after the description.
 
 * After that the following reference to the issue is expected:
 
