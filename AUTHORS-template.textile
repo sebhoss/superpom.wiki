@@ -38,3 +38,9 @@ bc..   * Sebastian Hoß <mail@shoss.de>
     hn/0/Rs=
     =Tyaz
     -----END PGP MESSAGE-----
+
+p. Or in more general form like this:
+
+bc..   * Sebastian Hoß <mail@shoss.de>
+
+    <content of WAIVER.asc>
