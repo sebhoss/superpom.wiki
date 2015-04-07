@@ -26,17 +26,7 @@ h2. ML-2 (Prototype)
 bc. "!https://img.shields.io/travis/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":http://travis-ci.org/sebhoss/PROJECT_TITLE
 
 
-h2. ML-3 (1.0.0)
-
-* First release published
-* OpenHub setup complete
-* The following badges can be added to the project badges header:
-
-bc. "!https://www.openhub.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.openhub.net/p/PROJECT_TITLE/
-bc. "!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE
-
-
-h2. ML-4 (Regressions)
+h2. ML-3 (Regressions)
 
 * Code coverage setup with coveralls complete
 * The following badge can be added to the project badges header:
@@ -44,12 +34,22 @@ h2. ML-4 (Regressions)
 bc. "!https://img.shields.io/coveralls/sebhoss/PROJECT_TITLE/master.svg?style=flat-square!":https://coveralls.io/r/sebhoss/PROJECT_TITLE
 
 
-h2. ML-5 (Quality)
+h2. ML-4 (Quality)
 
 * Coverity code scan setup complete
 * The following badge can be added to the project badges header:
 
 bc. "!https://scan.coverity.com/projects/PROJECT_NUMBER/badge.svg!":https://scan.coverity.com/projects/PROJECT_NUMBER
+
+
+h2. ML-5 (1.0.0)
+
+* First release published
+* OpenHub setup complete
+* The following badges can be added to the project badges header:
+
+bc. "!https://www.openhub.net/p/PROJECT_TITLE/widgets/project_thin_badge.gif!":https://www.openhub.net/p/PROJECT_TITLE/
+bc. "!https://img.shields.io/maven-central/v/com.github.sebhoss/PROJECT_TITLE.svg?style=flat-square!":https://maven-badges.herokuapp.com/maven-central/com.github.sebhoss/PROJECT_TITLE
 
 
 h2. ML-6 (Communication)
