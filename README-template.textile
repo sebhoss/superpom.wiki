@@ -9,6 +9,7 @@ h2. [badges]
 h3. Features
 h3. Development Status
 h2. Usage
+h3. Possible downsides/caveats/problems
 h3. Integration
 h3. Compatibility
 h2. License
