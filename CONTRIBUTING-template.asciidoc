@@ -17,11 +17,11 @@ If you feel like contributing, please do so! Fork the project and open a pull re
 [[copyright]]
 == Copyright
 
-* In case you are want to submit code, you have to agree to the licensing terms of this project. Do so by using @gpg@ to sign the WAIVER file included in this project:
+* In case you are want to submit code, you have to agree to the licensing terms of this project. Do so by using `gpg` to sign the WAIVER file included in this project:
 
 `gpg --no-version --armor --sign WAIVER`
 
-* After that, add yourself to the *AUTHORS* file, including whatever personal information you'd like to share and including the generated @WAIVER.asc@ file you get after running the above command.
+* After that, add yourself to the *AUTHORS* file, including whatever personal information you'd like to share and including the generated `WAIVER.asc` file you get after running the above command.
 
 
 [[branches]]
@@ -47,7 +47,7 @@ $ git checkout -b issue-123/maria # Maria's branch
 $ git checkout -b issue-123/nick # Nick's branch
 -----
 
-* "Merge":#merging at will the personal branches to the team-wide branch *after* rebasing onto it (in order to maintain a simple history). Eventually, the team-wide branch will be merged to @master@.
+* link:#merging[Merge] at will the personal branches to the team-wide branch *after* rebasing onto it (in order to maintain a simple history). Eventually, the team-wide branch will be merged to `master`.
 
 * Delete your branch from the upstream repository after it's merged (unless there is a specific reason not to). Tip: Use the following command to list merged branches:
 
@@ -88,8 +88,8 @@ $ git checkout -b issue-123/nick # Nick's branch
 
 * Similarly, if *commit A* solves a bug introduced by *commit B*, it should be stated in the message of *commit A*.
 
-* If a commit is going to be squashed to another commit use the @--squash@ and
-  @--fixup@ flags respectively, in order to make the intention clear:
+* If a commit is going to be squashed to another commit use the `--squash` and
+  `--fixup` flags respectively, in order to make the intention clear:
 
 `$ git commit --squash f387cab2`
 
